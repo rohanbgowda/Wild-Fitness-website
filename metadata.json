@@ -1,0 +1,6 @@
+{
+  "name": "WILD FITNESS",
+  "description": "Premium gym and fitness centre in Vijayanagar, Bengaluru. Book a free trial session, explore strength and cardio training, and enquire about memberships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
